@@ -1,0 +1,33 @@
+# ─────────────────────────────────────────────────
+# Gravador-TEA — .gitignore
+# NUNCA commite arquivos com chaves de API ou dados de pesquisa
+# ─────────────────────────────────────────────────
+
+# Variáveis de ambiente (JAMAIS commitar chaves)
+.env
+.env.local
+.env.*.local
+*.env
+
+# Backups de dados de pesquisa (dados sensíveis de participantes)
+*backup*.json
+*_dados_*.json
+
+# Wrangler (Cloudflare Workers CLI) — pode conter tokens
+.wrangler/
+wrangler.toml.local
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
